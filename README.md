@@ -60,6 +60,7 @@ Sistema para gestionar alquileres, mantenimiento y transacciones de bicicletas c
 <div align="center">
   <img src="graficas.png" alt="Gráficas del dashboard de EMS hechas con Chart.js" width="700" />
 </div>
+
 ---
 
 ## 4. Educación y Formación
