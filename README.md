@@ -2,32 +2,69 @@
   <img src="banner.png" alt="Banner" />
 </div>
 
-## 1. Resumen Ejecutivo
+## Índice
 
-Desarrollador de software en etapa técnica y formativa con conocimientos en el ciclo de vida del software (SDLC), diseño de bases de datos relacionales y desarrollo web. Especializado en **PHP**, **JavaScript**, **HTML/CSS** y **SQL**, con enfoque en calidad de software, estándares internacionales (ISO) y control de versiones con Git/GitHub.
+- [Sobre mí](#1-sobre-mí)
+- [Proyectos destacados](#2-proyectos-destacados)
+- [Competencias técnicas](#3-competencias-técnicas)
+- [Educación y formación](#4-educación-y-formación)
+- [Habilidades blandas](#5-habilidades-blandas)
 
-Destaco por una mentalidad analítica orientada a la resolución de problemas técnicos, optimización de consultas en BD y desarrollo modular. Cuento con experiencia en la gestión e implementación de proyectos integrales, desde el modelado de datos hasta el desarrollo de paneles interactivos.
+## 1. Sobre mí
+
+Técnico en programación de software del **SENA**, con la etapa lectiva terminada. Enfocado en **desarrollo web y bases de datos relacionales**. Trabajo en **PHP**, **JavaScript**, **HTML**, **CSS** y **SQL**, Uso Git/GitHub para el control de versiones y practico la calidad de software bajo estándares ISO.
+
+> **Busco prácticas** (etapa productiva) donde pueda aportar y seguir aprendiendo.
 
 ---
 
-## 2. Proyecto Destacado
+## 2. Proyectos Destacados:
 
 ### **eBike Management System (EMS)**
-
-* **Desafío:** Sistema de gestión de alquileres, mantenimiento y registro transaccional de bicicletas compartidas.
-* **Rol:** Diseñador de Base de Datos y Desarrollador Backend/Frontend.
-* **Tecnologías:** PHP, MySQL/MariaDB, JavaScript, HTML5, CSS3, Git.
-* **Resultado:** Implementación exitosa del esquema de datos, dashboard interactivo y flujo de alquiler funcional.
 
 <div align="center">
   <img src="ems.png" alt="ebike logo" />
 </div>
 
+Sistema para gestionar alquileres, mantenimiento y transacciones de bicicletas compartidas. **Proyecto de grado del SENA, terminado y desarrollado en equipo con un compañero.**
+
+**[Ver el repositorio de EMS →](https://github.com/EmanuelRU/ebike_mantenimiento)**
+
+* **Desafío:** Sistema de gestión de mantenimiento de bicicletas electricas.
+* **Tecnologías aplicadas:** PHP · MySQL · JavaScript · HTML5 · CSS3 · Git · Tailwind · Chart.js · SweetAlert
+* **Rol:** Diseñador de Base de Datos, Documentación y Desarrollador Backend/Frontend.
+* **Resultado:** Implementación exitosa del esquema de datos, dashboard interactivo dependiendo del rol y flujo del mantenimiento.
+
 ---
 
-## 3. Educación y Formación
+## 3. Competencias técnicas
 
-* **Técnico / Aprendiz en Desarrollo de Software**
+| Área | Tecnologías y conocimientos |
+| --- | --- |
+| **Lenguajes** | PHP, JavaScript (ES6+), SQL |
+| **Frontend** | HTML5, CSS3, interfaces adaptables |
+| **Bases de datos** | MySQL, modelado ER, claves y restricciones, triggers, procedimientos almacenados |
+| **Herramientas** | Git, GitHub, VS Code, Laragon, terminal |
+| **Frameworks y librerías** | Tailwind CSS, Bootstrap, Chart.js, SweetAlert |
+| **Calidad y procesos** | SDLC, ISO/IEC 12207, ISO/IEC 25010, ISO/IEC/IEEE 90003 |
+
+<p align="center">
+  <img height="80" src="php.png" alt="Logo de PHP"/> &nbsp;&nbsp;&nbsp;&nbsp;
+  <img height="80" src="html5.png" alt="Logo de HTML5"/> &nbsp;&nbsp;&nbsp;&nbsp;
+  <img height="80" src="sql.png" alt="Logo de SQL"/> &nbsp;&nbsp;&nbsp;&nbsp;
+  <img height="80" src="iso.png" alt="Logo de ISO"/>
+</p>
+
+#### Reportes con Chart.js
+
+<div align="center">
+  <img src="graficas.png" alt="Gráficas del dashboard de EMS hechas con Chart.js" width="700" />
+</div>
+---
+
+## 4. Educación y Formación
+
+* **Técnico en Programación de Software**
   * *Énfasis:* Ingeniería de Software, Programación Web y Bases de Datos Relacionales.
 * **Formación Complementaria:**
   * Calidad de Software bajo Estándares ISO (12207, 25010, 90003).
@@ -35,36 +72,7 @@ Destaco por una mentalidad analítica orientada a la resolución de problemas t�
 
 ---
 
-## 4. Competencias Técnicas
-
-* **Lenguajes:** PHP, JavaScript (ES6+), SQL, PSeInt (Pseudocódigo).
-* **Frontend:** HTML5, CSS3, Interfaces UI/UX adaptativas.
-* **Backend & Bases de Datos:** PHP, MySQL, MariaDB, Modificación de Esquemas, Claves FK/PK, Restricciones.
-* **Herramientas:** VS Code, XAMPP, Git, GitHub, Terminal / CLI.
-* **Estándares:** SDLC, ISO/IEC 12207, ISO/IEC 25010, ISO 90003, Modelado ER.
-
-<p align="center">
-  <img height="80" src="php.png" alt="php logo"/> &nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="80" src="html5.png" alt="html5 logo"/> &nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="80" src="sql.png" alt="sql logo"/> &nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="80" src="iso.png" alt="iso logo"/>
-</p>
-
----
-
-## 5. Experiencia Profesional
-
-### **Aprendiz / Desarrollador Junior (Proyecto Formativo)**
-*eBike Management System (EMS)* | **2025 – Presente**
-
-* **Diseño de Arquitectura de Datos:** Diseñé e implementé la estructura relacional para la gestión de bicicletas compartidas (tablas de alquileres, mantenimiento y transacciones con PK/FK e índices `TIMESTAMP` y `SERIAL`).
-* **Desarrollo Backend:** Creé scripts en PHP para lógica de negocio, validaciones y conexión con MySQL/MariaDB.
-* **Control de Versiones y Entornos:** Gestión de ramas y resolución de conflictos en Git/GitHub. Configuración de entornos locales en XAMPP y VS Code.
-* **Calidad de Software:** Aplicación de normativas ISO/IEC 12207 e ISO/IEC 25010 en el proceso de desarrollo.
-
----
-
-## 6. Habilidades Blandas
+## 5. Habilidades Blandas
 
 <table>
   <tr>
